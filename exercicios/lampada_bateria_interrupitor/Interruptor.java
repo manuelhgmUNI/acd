@@ -1,8 +1,6 @@
 //package acd.projetos.exercicios.lampada_bateria_interrupitor;
 import java.util.Vector;
 
-//import acd.projetos.exercicios.interrupitor.src.lampada;
-
 public class Interruptor 
 {   
     private Vector<Lampada> lampada;

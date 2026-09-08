@@ -1,4 +1,4 @@
-public class Lampada 
+public class Lampadaa
 {
     private boolean status;
 
