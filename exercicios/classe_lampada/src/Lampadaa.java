@@ -18,7 +18,7 @@ public class Lampadaa
     }
     public static void main(String[] args) 
     {
-        lampada lamp = new lampada();
+        Lampadaa lamp = new Lampadaa();
         System.out.println(lamp.estado());
         lamp.on();
         System.out.println(lamp.estado());
